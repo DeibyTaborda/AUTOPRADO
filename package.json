@@ -14,7 +14,6 @@
     "vue": "^3.5.40"
   },
   "devDependencies": {
-    "@rolldown/binding-win32-x64-msvc": "^1.1.5",
     "@tsconfig/node24": "^24.0.4",
     "@types/node": "^24.13.3",
     "@vitejs/plugin-vue": "^6.0.8",
